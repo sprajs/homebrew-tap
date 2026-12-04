@@ -5,15 +5,15 @@ Official Homebrew tap for [Plumb](https://plumb-lang.sh) — a strict referee fo
 ## Install
 
 ```sh
-brew install sprajs/tap/plumb
+brew install plumblang/tap/plumb
 ```
 
 Or add the tap first:
 
 ```sh
-brew tap sprajs/tap
+brew tap plumblang/tap
 brew install plumb
 ```
 
 - Website: https://plumb-lang.sh
-- Repository: https://github.com/sprajs/plumb
+- Repository: https://github.com/plumblang/plumb
